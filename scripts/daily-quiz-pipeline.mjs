@@ -8662,6 +8662,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved data-audit-checklist.md and bilingual assessment workbook data-handling seed themes.
+quizCatalog.push({
+  number: 135,
+  slug: "data-inventory-baseline",
+  shortTitle: "Data Inventory Baseline",
+  pageTitle: "DPDP Quiz 135 - Data Inventory Baseline",
+  eyebrow: "DPDP Quiz 135 | Data Inventory Baseline",
+  heroTitle: "Data Inventory Baseline: Map Before You Manage",
+  heroIntro: "Five practical start-of-project decisions for making a reliable map of personal data before a team reviews consent, security, sharing, and retention.",
+  cardDescription: "Five data-inventory scenarios on field dictionaries, storage mapping, ownership, external sharing, and making the inventory usable for review.",
+  audience: "Platform owners, programme data leads, implementors, and audit teams",
+  focus: "Data dictionaries, storage locations, processing ownership, sharing visibility, and evidence-based audit preparation",
+  resultSummary: "This set reinforces that useful compliance work begins with an accurate, maintained picture of what personal data exists, where it is held, and who uses it.",
+  topics: [{ label: "Lifecycle stage", text: "Project discovery and data-inventory baseline" }, { label: "Obligation area", text: "Audit readiness and accountable data mapping" }, { label: "Source", text: "Approved data-audit-checklist.md and bilingual assessment workbook data-handling seed themes" }],
+  questions: [
+    { module: "Field inventory", topic: "Unexplained column", text: "During a programme-system review, a team finds a column called 'household_ref' but no one can say whether it can identify a beneficiary or why it is collected. What is the best next step?", options: ["Document what the field contains, whether it is personal data, its purpose, and the accountable owner", "Leave it undocumented because the name is technical", "Copy the column into more spreadsheets so staff can investigate later", "Delete only the column heading without reviewing the data"], correct: 0, explanation: "The general audit checklist asks teams to know exactly what personal data a platform stores and to maintain a data dictionary or schema for its fields. An unexplained field needs a documented review, not an assumption." },
+    { module: "Storage map", topic: "Hidden export location", text: "A dashboard owner lists the production database in the inventory but later learns that weekly identifiable exports are saved in a separate cloud folder. What should be corrected?", options: ["Add the cloud folder and the export flow to the inventory of all personal-data storage locations", "List only the production database because it is the official system", "Move the folder to a personal drive so it is outside the platform review", "Treat exports as non-personal data once they are in a spreadsheet"], correct: 0, explanation: "The audit checklist asks whether the organisation knows where all personal data is stored, including tables, files, and cloud buckets. A storage map must include working copies and exports that contain personal data." },
+    { module: "Processing purpose", topic: "Duplicate collection", text: "Two teams collect the same beneficiary phone number in separate forms, but neither can explain which follow-up workflow needs it. Which inventory finding should trigger action?", options: ["The teams should record the stated purpose for each collection and review whether both collections are necessary", "They should keep both collections because duplicate records improve accuracy", "They should ask staff to collect an additional phone number as a backup", "They should remove the notice from both forms to simplify enrolment"], correct: 0, explanation: "The checklist links inventory work to knowing what data is held and the purpose of processing. Recording the purpose exposes unnecessary duplication and supports a minimisation review." },
+    { module: "External sharing", topic: "Undocumented processor feed", text: "An audit discovers that an external SMS provider receives a nightly file of participant phone numbers, but the platform inventory does not mention the provider. What information must the inventory capture?", options: ["That data is shared externally, with which recipient, for what purpose, and under what approved arrangement", "Only the number of messages sent each night", "The provider's marketing brochure", "Nothing, because the provider does not own the programme"], correct: 0, explanation: "The general checklist specifically asks whether platform data is shared with an external party and whether a Data Processing Agreement is in place. The inventory should make that processing relationship visible for review." },
+    { module: "Inventory maintenance", topic: "New mobile feature", text: "Before a mobile app release adds location capture to an existing beneficiary workflow, how should the data inventory be used?", options: ["Update the inventory and data dictionary before release to record the new field, purpose, storage, access, and retention implications", "Wait until the next annual audit because the feature is small", "Add the location only to a developer note that programme teams cannot see", "Collect the location first and decide its purpose after testing"], correct: 0, explanation: "A data inventory is an operational control, not a one-time form. Updating it before a new collection feature helps the team assess what is collected, why, where it is stored, and who should have access." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1

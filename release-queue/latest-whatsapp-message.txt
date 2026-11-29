@@ -1,7 +1,7 @@
-DPDP Quiz 124 | ODK Offline Data Hygiene
+DPDP Quiz 125 | AMRIT Access Assurance
 
-Five ODK field-data scenarios on minimum collection, encrypted devices, safe sync, local-copy cleanup, and form-version control.
+Five AMRIT access scenarios on role-based visibility, inactive sessions, audit trails, ABHA-linked records, and vendor safeguards.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-124-odk-offline-data-hygiene/
+https://abeezith.github.io/dpdp-knowledge/quiz-125-amrit-access-assurance/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
