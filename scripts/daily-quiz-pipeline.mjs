@@ -8685,6 +8685,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved role-guidance.md and data-audit-checklist.md.
+quizCatalog.push({
+  number: 136,
+  slug: "developer-release-assurance",
+  shortTitle: "Developer Release Assurance",
+  pageTitle: "DPDP Quiz 136 - Developer Release Assurance",
+  eyebrow: "DPDP Quiz 136 | Developer Release Assurance",
+  heroTitle: "Developer Release Assurance: Build Privacy Checks Into Go-Live",
+  heroIntro: "Five release-stage decisions for developers who need to turn DPDP controls into observable safeguards before a beneficiary-data feature reaches production.",
+  cardDescription: "Five developer release checks on unnecessary fields, encrypted connections, access design, vendor safeguards, and recovery evidence.",
+  audience: "Developers, platform owners, QA leads, and product teams",
+  focus: "Data minimisation, encryption in transit, RBAC, processor safeguards, and tested recovery",
+  resultSummary: "This set reinforces that a privacy-first release needs evidence of the minimum data, protected access, secure suppliers, and recoverable operations.",
+  topics: [{ label: "Role", text: "Developer and platform-owner release decisions" }, { label: "Lifecycle stage", text: "Pre-production design and go-live assurance" }, { label: "Source", text: "Approved role guidance and data-audit checklist" }],
+  questions: [
+    { module: "Data minimisation", topic: "Convenience identifier", text: "A developer adds a mandatory alternate-phone field to a beneficiary appointment feature because it might help a future campaign, but the current service has no use for it. What should the release review require?", options: ["Remove the field or document a defined current purpose before release", "Keep it mandatory because future usefulness is enough", "Hide the field from the notice until the campaign begins", "Ask each tester whether they personally like the field"], correct: 0, explanation: "The developer guidance requires the team to identify the minimum personal data a feature needs. A field without a defined operational purpose should not be collected merely because it may be useful later." },
+    { module: "Encryption in transit", topic: "New intake endpoint", text: "A new web form sends beneficiary details to the platform through an unencrypted HTTP endpoint during testing. Which control must be in place before it goes live?", options: ["Protect the transmission with HTTPS/TLS", "Keep HTTP if the page has a long privacy notice", "Encrypt only the exported spreadsheet after submission", "Rely on staff not to inspect the network"], correct: 0, explanation: "The audit checklist asks whether data is encrypted in transit using HTTPS/TLS. A notice or staff instruction does not replace a technical safeguard for data moving to the platform." },
+    { module: "RBAC", topic: "Support-dashboard role", text: "A support-dashboard feature will show named beneficiary records, but the proposed role gives every logged-in programme employee the same view. What is the strongest release decision?", options: ["Define role-based access so only authorised people with a work need can see the records", "Launch broadly and remove access only after a complaint", "Replace every name with initials while leaving full records open", "Give all users an administrator role to simplify support"], correct: 0, explanation: "Both the developer card and audit checklist require RBAC: access should be limited to authorised people who need the data for their role. Broad convenience access is not an adequate control." },
+    { module: "Processor safeguards", topic: "Hosted notification service", text: "A product team plans to use a new vendor to send programme reminders containing personal data. Before enabling the integration, what must the developer confirm with the accountable team?", options: ["That the processor arrangement includes appropriate security safeguards and approved handling of the data", "That the vendor's interface uses the same brand colours", "That the vendor promises to delete emails from its marketing list", "That one engineer can access the vendor account without review"], correct: 0, explanation: "The approved materials require vendor or Data Processor arrangements to include equivalent security safeguards. A technical integration should not bypass the accountable review of the processor relationship." },
+    { module: "Recovery readiness", topic: "Release evidence", text: "A release checklist confirms that backups are scheduled for a new beneficiary service, but the team has never restored one. What should be completed before treating recovery readiness as evidenced?", options: ["Run and document a restore test that demonstrates the backup can be recovered", "Increase the backup frequency without attempting recovery", "Store the production password with the backups", "Assume a cloud vendor's general reputation proves restorability"], correct: 0, explanation: "The general audit checklist asks whether backups are tested for restorability. A documented restore test provides evidence that recovery works, rather than simply showing that a backup job exists." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1

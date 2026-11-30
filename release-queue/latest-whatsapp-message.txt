@@ -1,7 +1,7 @@
-DPDP Quiz 125 | AMRIT Access Assurance
+DPDP Quiz 126 | Grievance Resolution Practice
 
-Five AMRIT access scenarios on role-based visibility, inactive sessions, audit trails, ABHA-linked records, and vendor safeguards.
+Five grievance-handling scenarios on published channels, request routing, response evidence, the 90-day window, and escalation after an internal resolution attempt.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-125-amrit-access-assurance/
+https://abeezith.github.io/dpdp-knowledge/quiz-126-grievance-resolution-practice/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

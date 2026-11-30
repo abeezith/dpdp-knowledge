@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-11-29T13:32:56.8150035Z",
-  "publishedThisRun": "quiz-125-amrit-access-assurance",
-  "latestPublishedFolder": "quiz-125-amrit-access-assurance",
-  "lastPublishedAt": "2026-11-29T13:30:43.301Z",
-  "lastPublishedOnLocalDate": "2026-11-29",
+  "updatedAt": "2026-11-30T13:35:45.188Z",
+  "publishedThisRun": "quiz-126-grievance-resolution-practice",
+  "latestPublishedFolder": "quiz-126-grievance-resolution-practice",
+  "lastPublishedAt": "2026-11-30T13:34:47.013Z",
+  "lastPublishedOnLocalDate": "2026-11-30",
   "lastNotificationSentFor": "quiz-125-amrit-access-assurance",
   "queuedFolders": [
-    "quiz-126-grievance-resolution-practice",
     "quiz-127-jharkhand-consent-conversation",
     "quiz-128-advanced-retention-control-review",
     "quiz-129-beginner-beneficiary-rights-basics",
@@ -15,7 +14,8 @@
     "quiz-132-implementor-grievance-routing",
     "quiz-133-dhis2-assurance-evidence",
     "quiz-134-bihar-partner-sharing-gate",
-    "quiz-135-data-inventory-baseline"
+    "quiz-135-data-inventory-baseline",
+    "quiz-136-developer-release-assurance"
   ],
   "queuedCount": 10
 }
