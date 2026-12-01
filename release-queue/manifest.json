@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-11-30T13:39:00Z",
-  "publishedThisRun": "quiz-126-grievance-resolution-practice",
-  "latestPublishedFolder": "quiz-126-grievance-resolution-practice",
-  "lastPublishedAt": "2026-11-30T13:34:47.013Z",
-  "lastPublishedOnLocalDate": "2026-11-30",
+  "updatedAt": "2026-12-01T13:33:00.390Z",
+  "publishedThisRun": "quiz-127-jharkhand-consent-conversation",
+  "latestPublishedFolder": "quiz-127-jharkhand-consent-conversation",
+  "lastPublishedAt": "2026-12-01T13:31:21.384Z",
+  "lastPublishedOnLocalDate": "2026-12-01",
   "lastNotificationSentFor": "quiz-126-grievance-resolution-practice",
   "queuedFolders": [
-    "quiz-127-jharkhand-consent-conversation",
     "quiz-128-advanced-retention-control-review",
     "quiz-129-beginner-beneficiary-rights-basics",
     "quiz-130-advanced-breach-decision-sequence",
@@ -15,7 +14,8 @@
     "quiz-133-dhis2-assurance-evidence",
     "quiz-134-bihar-partner-sharing-gate",
     "quiz-135-data-inventory-baseline",
-    "quiz-136-developer-release-assurance"
+    "quiz-136-developer-release-assurance",
+    "quiz-137-child-media-consent-decisions"
   ],
   "queuedCount": 10
 }

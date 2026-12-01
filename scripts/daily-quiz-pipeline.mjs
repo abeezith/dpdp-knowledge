@@ -8708,6 +8708,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved consent-templates.md, learning-modules.md, and bilingual assessment workbook child-data seed themes.
+quizCatalog.push({
+  number: 137,
+  slug: "child-media-consent-decisions",
+  shortTitle: "Child Media Consent Decisions",
+  pageTitle: "DPDP Quiz 137 - Child Media Consent Decisions",
+  eyebrow: "DPDP Quiz 137 | Child Media Consent Decisions",
+  heroTitle: "Child Media Consent Decisions: Separate Care From Communications",
+  heroIntro: "Five practical choices for field teams handling children's information, photographs, audio, and follow-up records without treating programme participation as permission for every use.",
+  cardDescription: "Five child-data scenarios on parent or guardian consent, purpose-specific media use, service without pressure, safe records, and removal requests.",
+  audience: "Karuna Fellows, Gandhi Fellows, programme officers, and communications teams",
+  focus: "Children's data, parent or guardian consent, purpose-specific media permissions, rights handling, and safe field practice",
+  resultSummary: "This set reinforces a clear boundary: health or programme activity does not automatically authorise a child's image, voice, or story for communications.",
+  topics: [{ label: "Obligation area", text: "Children's data and purpose-specific media consent" }, { label: "Field setting", text: "Health camps and community programme visits" }, { label: "Source", text: "Approved consent templates, learning modules, and bilingual quiz seed themes" }],
+  questions: [
+    { module: "Child media", topic: "Camp photograph", text: "At a child-health camp, a team has a parent's agreement for the child's care record. The communications unit asks to photograph the child for a website story. What should happen before the photograph is taken?", options: ["Obtain parent or guardian consent that specifically describes the proposed website use", "Take the photograph because care-record agreement covers all programme activity", "Photograph the child without consent if no name appears in the caption", "Ask another beneficiary to approve the photograph"], correct: 0, explanation: "The approved media template treats photography or video as a separate, purpose-specific decision. Consent for care records does not automatically cover website communications, and a child's parent or guardian must provide the required consent." },
+    { module: "No-pressure choice", topic: "Refused interview", text: "A guardian agrees to a child's nutrition assessment but declines a video interview for a donor report. How should the field team respond?", options: ["Continue the assessment and record that media consent was declined", "Withhold the assessment until the guardian accepts the interview", "Treat the refusal as permission to record audio only", "Ask the child to override the guardian's decision"], correct: 0, explanation: "The media-consent template says a person may say no without affecting services or benefits. The team should respect the separate refusal while continuing the agreed programme service." },
+    { module: "Purpose description", topic: "Vague release form", text: "A proposed child-photo form says only that images may be used 'for awareness.' Which improvement is most aligned with the approved template?", options: ["State the concrete use, such as an internal report, donor report, website, or training material", "Keep the wording broad so it can cover future uses", "Remove the form because a verbal assurance is enough", "Ask staff to decide the purpose after publication"], correct: 0, explanation: "The template requires the proposed photograph, video, or audio purpose to be described specifically. Broad language does not give a guardian a meaningful basis for the decision." },
+    { module: "Media withdrawal", topic: "Removal request", text: "A guardian later asks for a consented child's photograph to be removed from materials. What response best matches the approved media notice?", options: ["Route the request through the named contact and act on it through the established removal process", "Ignore it because the original consent can never change", "Delete the child's health record even though the request concerns a photograph", "Post the request in a public group for a quick decision"], correct: 0, explanation: "The media template tells people they can ask for their photograph or recording to be removed by contacting the stated person. The request needs controlled handling, not dismissal or unnecessary exposure of records." },
+    { module: "Safe documentation", topic: "Consent record", text: "After a guardian gives consent for an audio clip to be used in staff training, which record best supports accountable handling?", options: ["A dated consent record identifying the guardian, child, stated training use, and relevant form or record ID", "A colleague's memory that the guardian seemed comfortable", "A message saying the clip is probably fine to use anywhere", "No record because the audio is not written data"], correct: 0, explanation: "The consent templates require the decision and relevant details to be documented. Recording the specific approved use and the linked consent record helps prevent the clip being repurposed casually." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1
