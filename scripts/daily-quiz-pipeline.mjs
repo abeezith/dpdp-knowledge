@@ -8731,6 +8731,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved act-and-rules-summary.md, consent-templates.md, and data-audit-checklist.md.
+quizCatalog.push({
+  number: 138,
+  slug: "programme-intake-assurance",
+  shortTitle: "Programme Intake Assurance",
+  pageTitle: "DPDP Quiz 138 - Programme Intake Assurance",
+  eyebrow: "DPDP Quiz 138 | Programme Intake Assurance",
+  heroTitle: "Programme Intake Assurance: Make Each Field Earn Its Place",
+  heroIntro: "Five intermediate decisions for teams preparing an enrolment workflow that is specific, understandable, and accountable before personal data starts to flow.",
+  cardDescription: "Five enrolment-quality checks on itemised notices, defined purposes, relevant-language access, consent evidence, and controlled sharing.",
+  audience: "Programme officers, field implementors, enrolment teams, and platform owners",
+  focus: "Notice design, purpose limitation, minimum collection, consent records, and sharing boundaries",
+  resultSummary: "This set reinforces that a reliable intake workflow starts with an understandable, purpose-led notice and only the data the programme actually needs.",
+  topics: [{ label: "Lifecycle stage", text: "Programme enrolment and intake design" }, { label: "Obligation area", text: "Rule 3 notice and consent practice" }, { label: "Source", text: "Approved DPDP summary, consent templates, and audit checklist" }],
+  questions: [
+    { module: "Itemised notice", topic: "New livelihood form", text: "A livelihood programme's enrolment form says it collects 'all details needed for support' but does not list the fields. Before the team starts collecting data, what should it change?", options: ["Itemise the actual personal-data fields that will be collected", "Keep the wording broad so staff can add any useful field later", "Ask beneficiaries to guess which fields may be needed", "List only the programme name because fields are an internal matter"], correct: 0, explanation: "The approved Rule 3 guidance and audit checklist require the notice to itemise the specific data items collected. A broad catch-all phrase does not give a person a clear view of what is being collected." },
+    { module: "Purpose limitation", topic: "Optional family detail", text: "An enrolment team proposes collecting every household member's Aadhaar number because it could be useful for a future project, although the current service only needs the applicant's contact details and village. What is the best design decision?", options: ["Collect only the information needed for the defined current programme purpose", "Collect every number now because future projects may need it", "Collect the extra data but do not mention it in the notice", "Ask the field worker to decide household by household without a standard"], correct: 0, explanation: "The approved materials emphasise data minimisation and a specific purpose. Data should not be gathered just because it may become useful in an undefined future activity." },
+    { module: "Accessible notice", topic: "Local-language enrolment", text: "A team will enrol people in a district where many participants are more comfortable in Hindi than English. Which preparation best matches the approved notice guidance?", options: ["Provide the notice in a relevant Indian language and explain it in clear, plain language", "Use English only because the digital form is in English", "Give staff a short verbal summary but no notice", "Translate only the signature line"], correct: 0, explanation: "The summary requires a notice in clear, plain language and makes it available in English and relevant scheduled Indian languages. A participant needs a meaningful explanation before consent-based collection." },
+    { module: "Consent evidence", topic: "Completed intake", text: "After an eligible beneficiary agrees to enrol, what record is most useful for showing that the consent process occurred as designed?", options: ["A record with the date and the signature or verbal-consent details linked to the form or record ID", "A supervisor's informal statement that the team usually explains the programme", "Only a count of how many people were enrolled that day", "A blank copy of the form kept at the district office"], correct: 0, explanation: "The audit checklist calls for documented consent, including the date, signature or verbal record, and form ID. This creates evidence connected to the individual intake rather than a general assertion." },
+    { module: "Sharing boundary", topic: "Partner reporting", text: "A programme notice says that identifiable enrolment information may be shared with the named State partner for programme reporting. A staff member later suggests posting the same spreadsheet in a public community group for transparency. What should the team do?", options: ["Do not post it publicly; keep sharing within the stated purpose and approved recipient boundary", "Post it because the programme already named one partner", "Post it after removing only the telephone-number column", "Let each beneficiary decide whether to forward the spreadsheet"], correct: 0, explanation: "The approved enrolment template distinguishes stated partner reporting from public or commercial use. Sharing should remain aligned to the communicated purpose and controlled recipient context." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1

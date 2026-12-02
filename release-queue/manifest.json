@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-01T13:39:00Z",
-  "publishedThisRun": "quiz-127-jharkhand-consent-conversation",
-  "latestPublishedFolder": "quiz-127-jharkhand-consent-conversation",
-  "lastPublishedAt": "2026-12-01T13:31:21.384Z",
-  "lastPublishedOnLocalDate": "2026-12-01",
+  "updatedAt": "2026-12-02T13:36:19.459Z",
+  "publishedThisRun": "quiz-128-advanced-retention-control-review",
+  "latestPublishedFolder": "quiz-128-advanced-retention-control-review",
+  "lastPublishedAt": "2026-12-02T13:35:18.677Z",
+  "lastPublishedOnLocalDate": "2026-12-02",
   "lastNotificationSentFor": "quiz-127-jharkhand-consent-conversation",
   "queuedFolders": [
-    "quiz-128-advanced-retention-control-review",
     "quiz-129-beginner-beneficiary-rights-basics",
     "quiz-130-advanced-breach-decision-sequence",
     "quiz-131-gandhi-fellow-audio-consent",
@@ -15,7 +14,8 @@
     "quiz-134-bihar-partner-sharing-gate",
     "quiz-135-data-inventory-baseline",
     "quiz-136-developer-release-assurance",
-    "quiz-137-child-media-consent-decisions"
+    "quiz-137-child-media-consent-decisions",
+    "quiz-138-programme-intake-assurance"
   ],
   "queuedCount": 10
 }
