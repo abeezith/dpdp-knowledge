@@ -8754,6 +8754,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved data-audit-checklist.md, consent-templates.md, learning-modules.md, and bilingual assessment workbook readiness seed themes.
+quizCatalog.push({
+  number: 139,
+  slug: "bihar-mobile-collection-safeguards",
+  shortTitle: "Bihar Mobile Collection Safeguards",
+  pageTitle: "DPDP Quiz 139 - Bihar Mobile Collection Safeguards",
+  eyebrow: "DPDP Quiz 139 | Bihar Mobile Collection Safeguards",
+  heroTitle: "Bihar Mobile Collection: Secure the Field Workflow",
+  heroIntro: "Five practical field decisions on collecting beneficiary information on mobile devices while protecting purpose, access, transmission, and follow-up records.",
+  cardDescription: "Five Bihar field-collection scenarios on minimum fields, device locks, offline records, secure sync, and accountable corrections.",
+  audience: "Field implementors, programme officers, mobile-data collectors, and supervisors",
+  focus: "Minimum collection, mobile-device safeguards, offline data, secure transmission, and correction handling",
+  resultSummary: "This set reinforces that a safe mobile workflow is designed before collection: take only needed data, lock it down, synchronise securely, and route requests responsibly.",
+  topics: [{ label: "Field setting", text: "Bihar mobile enrolment and follow-up visits" }, { label: "Lifecycle stage", text: "Collection, local storage, synchronisation, and correction" }, { label: "Source", text: "Approved audit checklist, consent templates, learning modules, and bilingual readiness seeds" }],
+  questions: [
+    { module: "Minimum collection", topic: "Household follow-up form", text: "A Bihar field team is configuring a mobile form for postnatal follow-up. The programme requires the mother's contact number and village, but a proposed field asks for every family member's occupation with no current use. What should the team do?", options: ["Remove the unrelated field unless a defined programme purpose requires it", "Keep it because extra information may help a future project", "Collect it but omit it from the notice", "Let each field worker decide whether to ask it"], correct: 0, explanation: "The approved guidance requires collection to be limited to the fields needed for the stated purpose. An undefined future use is not a reason to add personal data to a live form." },
+    { module: "Mobile security", topic: "Shared collection phone", text: "A collector uses a shared Android phone for beneficiary visits and leaves the device unlocked between households. Which control best follows the approved field-data safeguards?", options: ["Use a strong device lock and restrict app access to authorised users", "Keep it unlocked so the next visit starts faster", "Write the beneficiary list on the phone case as a backup", "Share one account password with all village volunteers"], correct: 0, explanation: "The audit checklist calls for access controls and secure handling of personal data. A device lock and authorised-user access reduce exposure if a shared field device is misplaced or used by the wrong person." },
+    { module: "Offline records", topic: "End-of-day sync", text: "A mobile form stores completed beneficiary records offline because network coverage is unavailable during visits. Once connectivity returns, what is the safest routine?", options: ["Synchronise through the approved secure system as soon as practical and avoid retaining unnecessary local copies", "Send screenshots of every record through a personal messaging app", "Leave the forms indefinitely on the phone because they may be useful", "Copy the records into a public spreadsheet before synchronising"], correct: 0, explanation: "The approved materials stress secure handling, authorised systems, and retention discipline. Offline collection should be followed by controlled synchronisation and review of local copies, not informal sharing or indefinite storage." },
+    { module: "Secure transmission", topic: "Form sync endpoint", text: "During a test, a developer finds that the field app transmits enrolment responses through an unencrypted connection. What must be corrected before wider field use?", options: ["Configure HTTPS/TLS so personal data is encrypted in transit", "Rely on the device lock because transmission controls are separate", "Ask collectors to submit forms only during daylight", "Add a longer privacy notice while retaining the unencrypted connection"], correct: 0, explanation: "The approved audit checklist requires encryption in transit using HTTPS/TLS. Device controls and notices do not protect information while it travels between the mobile app and the platform." },
+    { module: "Correction request", topic: "Wrong village entered", text: "At a follow-up visit, a beneficiary says the village entered in yesterday's mobile form is incorrect. What should the collector do?", options: ["Record the correction and route it through the approved verification and update process", "Edit a different household entry until the village looks correct", "Tell the beneficiary that submitted mobile forms can never be corrected", "Send the full form to a public group for confirmation"], correct: 0, explanation: "The learning modules direct frontline staff to record and escalate correction requests through the programme process. This supports the person's right to correction while keeping the record confidential and traceable." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1

@@ -428,10 +428,10 @@
         </div>
       </div>
       <p class="eyebrow">DPDP Quiz 98 | Data Quality Sharing Gate</p>
-      <h1>Data Quality and Sharing: Check Before You Send</h1>
-      <p>Five advanced scenarios on validating beneficiary information, limiting access, and making safe sharing decisions before data moves between teams.</p>
+      <h1>Data Quality Sharing Gate: Accurate, Limited, and Accountable</h1>
+      <p>Five decisions on preparing personal data for sharing, access, and decision-making.</p>
       <div class="topics">
-        <div class="topic"><strong>Project Stage</strong>Quality review before decision-making or sharing</div><div class="topic"><strong>Obligation Area</strong>Accuracy, minimisation, access control, and purpose limitation</div><div class="topic"><strong>Source</strong>Approved act-and-rules-summary.md</div>
+        <div class="topic"><strong>Lifecycle stage</strong>Quality review and controlled sharing</div><div class="topic"><strong>Obligation area</strong>Accuracy, minimisation, security, and consent</div><div class="topic"><strong>Source</strong>Approved act-and-rules-summary.md</div>
       </div>
       <button class="start" id="startBtn">Start quiz</button>
     </div>
@@ -444,10 +444,10 @@
             "topic": "Outreach assignment",
             "text": "Before sharing a beneficiary list with a partner that will assign outreach visits, the team finds several duplicate records and outdated mobile numbers. What should it do first?",
             "options": [
-                  "Share the file unchanged because the partner can sort it out later",
+                  "Send a public link so beneficiaries can edit every record",
                   "Check and improve completeness, accuracy, and consistency before the decision-use sharing",
-                  "Remove all contact fields without checking whether the visits can be assigned",
-                  "Send a public link so beneficiaries can edit every record"
+                  "Remove all contact fields without checking whether the visits can be assigned, with no escalation at all",
+                  "Share the file unchanged because the partner can sort it out later"
             ],
             "correct": 1,
             "explanation": "When personal data is used to make a decision affecting a beneficiary or is shared with another Data Fiduciary, Section 8(3) requires completeness, accuracy, and consistency."
@@ -457,10 +457,10 @@
             "topic": "New partner request",
             "text": "A donor asks for individual-level beneficiary data for a new research activity that was not part of the original consent purpose. The team intends to rely on consent. What is the best next step?",
             "options": [
-                  "Send the data because the donor funds the programme",
                   "Use the original consent silently because the data is already collected",
+                  "Send the data because the donor funds the programme",
                   "Seek a fresh, specific choice for the new purpose before using the data that way",
-                  "Replace the names with serial numbers and assume consent no longer matters"
+                  "Replace the names with serial numbers and assume consent no longer matters, with nothing else checked"
             ],
             "correct": 2,
             "explanation": "Valid consent is specific to a defined purpose. Where consent is the basis, a new purpose needs a fresh, specific choice rather than silent reuse."
@@ -470,12 +470,12 @@
             "topic": "District dashboard",
             "text": "A district coordinator needs records for two blocks but is given a dashboard showing all state beneficiaries. Which control most directly reduces the DPDP risk?",
             "options": [
-                  "Give every coordinator the same statewide view for convenience",
+                  "Ask the coordinator to share the dashboard password with field teams, with nothing else checked",
+                  "Export the statewide file to a personal device for faster filtering",
                   "Limit access to the records needed for the coordinator's assigned work",
-                  "Ask the coordinator to share the dashboard password with field teams",
-                  "Export the statewide file to a personal device for faster filtering"
+                  "Give every coordinator the same statewide view for convenience"
             ],
-            "correct": 1,
+            "correct": 2,
             "explanation": "Rule 6 requires access controls on computer resources. Restricting access to work need reduces unnecessary exposure of personal data."
       },
       {
@@ -486,7 +486,7 @@
                   "International transfers are always prohibited",
                   "The file may be transferred only after publishing every beneficiary name",
                   "Transfers are currently permitted unless restricted, but purpose limitation and minimisation still apply",
-                  "Removing the word 'beneficiary' from the filename makes the file anonymous"
+                  "Removing the word 'beneficiary' from the filename makes the file anonymous, even if the programme is urgent"
             ],
             "correct": 2,
             "explanation": "The summary describes a negative-list approach to cross-border transfers, while keeping purpose limitation and data minimisation relevant to any identifiable-data sharing."
@@ -496,12 +496,12 @@
             "topic": "Language and proof",
             "text": "A field team used a Hindi notice during enrolment but retained only an unsigned spreadsheet with no record of the purpose explained. What evidence gap should it close?",
             "options": [
-                  "A record showing who agreed, when, and for which stated purpose",
                   "A longer internal budget note",
-                  "A list of all staff birthdays",
-                  "A blanket statement allowing every future use"
+                  "A blanket statement allowing every future use, with no escalation at all",
+                  "A record showing who agreed, when, and for which stated purpose",
+                  "A list of all staff birthdays"
             ],
-            "correct": 0,
+            "correct": 2,
             "explanation": "The Data Fiduciary bears the burden of proving that notice was given and consent obtained. A clear record should link the person, timing, and specific agreed purpose."
       }
 ];
@@ -724,7 +724,7 @@
           </div>
         </div>
         <div style="font-size:var(--body-size); line-height:1.7; color:var(--ink); margin-top:18px;">
-          This set reinforces a disciplined sharing gate: validate data quality, restrict access, and confirm purpose before identifiable information moves.
+          This set reinforces a simple sharing default: use accurate data, limit it to the stated purpose, and retain evidence for each decision.
         </div>
         <div class="actions" style="justify-content:flex-start; margin-top:24px;">
           <a class="next" href="${completionNav.previousHref}">${completionNav.previousLabel}</a>

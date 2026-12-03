@@ -444,12 +444,12 @@
             "topic": "Hosted platform mapping",
             "text": "A programme plans to use an overseas cloud platform for beneficiary case records. What should the team establish before moving any records?",
             "options": [
-                  "That the platform has the lowest price, with no further review",
                   "The data categories, transfer destination, purpose, and safeguards needed for the flow",
+                  "That the platform has the lowest price, with no further review, without any further review",
                   "Only the number of staff who prefer the platform",
                   "That an overseas vendor is automatically approved"
             ],
-            "correct": 1,
+            "correct": 0,
             "explanation": "The audit checklist calls for a record of where personal data is held, including whether it is in India or abroad. Mapping the data, destination, purpose, and safeguards enables an accountable review."
       },
       {
@@ -457,12 +457,12 @@
             "topic": "Current government direction",
             "text": "Before a cross-border transfer is activated, what is the safest compliance check?",
             "options": [
-                  "Check whether a current government notification restricts transfer to the proposed country or territory",
-                  "Assume that a contract clause replaces all legal checks",
-                  "Send a sample of personal data first to test the service",
-                  "Rely on an old vendor presentation"
+                  "Send a sample of personal data first to test the service, as the final step, without any further review",
+                  "Rely on an old vendor presentation, without any further review",
+                  "Assume that a contract clause replaces all legal checks, as the final step",
+                  "Check whether a current government notification restricts transfer to the proposed country or territory"
             ],
-            "correct": 0,
+            "correct": 3,
             "explanation": "The approved Act-and-Rules summary explains that transfers are permitted except to countries or territories restricted by government notification. The restriction check must be current and documented."
       },
       {
@@ -470,10 +470,10 @@
             "topic": "Least-privilege support",
             "text": "An overseas vendor needs to troubleshoot a dashboard. Which access arrangement best follows the data-minimisation and security guidance?",
             "options": [
-                  "Give all vendor engineers permanent access to the production database",
-                  "Export a full beneficiary file to a shared folder for convenience",
+                  "Give all vendor engineers permanent access to the production database, with no escalation at all, and treat that as enough",
+                  "Export a full beneficiary file to a shared folder for convenience, and treat that as enough",
                   "Give time-bound, role-based access only to the data needed for the support task and log the activity",
-                  "Ask a field worker to share screenshots over a personal messaging app"
+                  "Ask a field worker to share screenshots over a personal messaging app, without any further review"
             ],
             "correct": 2,
             "explanation": "The approved guidance emphasises minimum necessary access, role-based controls, and auditability. Support access should be narrow, controlled, and reviewable rather than broad or permanent."
@@ -483,12 +483,12 @@
             "topic": "Transfer evidence",
             "text": "What record best supports a defensible decision to share personal data with an overseas service provider?",
             "options": [
-                  "An undocumented verbal assurance from the provider",
                   "A record of the purpose, data involved, destination, approval, processor obligations, and security safeguards",
-                  "A list of unrelated project deadlines",
-                  "Only a screenshot of the provider's home page"
+                  "Only a screenshot of the provider's home page, even if the programme is urgent, with nothing else checked",
+                  "An undocumented verbal assurance from the provider, as the final step, without any further review",
+                  "A list of unrelated project deadlines, even if the programme is urgent, with nothing else checked"
             ],
-            "correct": 1,
+            "correct": 0,
             "explanation": "The audit guidance calls for data-sharing records and evidence that privacy controls are in place. Documenting the purpose, destination, safeguards, and accountable approvals makes the flow reviewable."
       },
       {
@@ -496,12 +496,12 @@
             "topic": "Research reuse request",
             "text": "A regional team wants to send identifiable programme data to an overseas research partner for a new analysis. What should happen before the transfer?",
             "options": [
+                  "Send the whole database because research teams may need it later, without any further review, as the final step",
                   "Confirm the new purpose is authorised, assess whether the data can be anonymised or minimised, and complete the required sharing review",
-                  "Reuse the data because it was already collected once",
-                  "Send the whole database because research teams may need it later",
-                  "Let an individual staff member decide without a recorded review"
+                  "Let an individual staff member decide without a recorded review, with no escalation at all, and treat that as enough",
+                  "Reuse the data because it was already collected once, even if the programme is urgent, with nothing else checked"
             ],
-            "correct": 0,
+            "correct": 1,
             "explanation": "A new analysis is a new use to assess. The approved materials emphasise purpose limitation, data minimisation, anonymisation where possible, and documented review before external sharing."
       }
 ];
@@ -724,7 +724,7 @@
           </div>
         </div>
         <div style="font-size:var(--body-size); line-height:1.7; color:var(--ink); margin-top:18px;">
-          This set reinforces a community-work default: explain first, collect only what is agreed, keep media separate, and escalate requests rather than improvising.
+          This set reinforces that cross-border transfers need a current restriction check, a defined purpose, minimum necessary data, and documented safeguards.
         </div>
         <div class="actions" style="justify-content:flex-start; margin-top:24px;">
           <a class="next" href="${completionNav.previousHref}">${completionNav.previousLabel}</a>

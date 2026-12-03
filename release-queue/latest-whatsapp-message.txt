@@ -1,7 +1,7 @@
-DPDP Quiz 128 | Advanced Retention Control Review
+DPDP Quiz 129 | Beginner Beneficiary Rights Basics
 
-Five advanced retention-control scenarios on documented schedules, 48-hour erasure notice, legal holds, audit-log retention, and evidence of deletion.
+Five beginner scenarios on access, correction, withdrawal, nomination, and grievance routing for beneficiary data requests.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-128-advanced-retention-control-review/
+https://abeezith.github.io/dpdp-knowledge/quiz-129-beginner-beneficiary-rights-basics/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
