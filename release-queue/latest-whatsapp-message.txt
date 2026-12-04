@@ -1,7 +1,7 @@
-DPDP Quiz 129 | Beginner Beneficiary Rights Basics
+DPDP Quiz 130 | Advanced Breach Decision Sequence
 
-Five beginner scenarios on access, correction, withdrawal, nomination, and grievance routing for beneficiary data requests.
+Five advanced breach-response scenarios on evidence preservation, containment, assessment, notifications, and prevention of recurrence.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-129-beginner-beneficiary-rights-basics/
+https://abeezith.github.io/dpdp-knowledge/quiz-130-advanced-breach-decision-sequence/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

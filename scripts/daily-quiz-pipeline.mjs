@@ -8777,6 +8777,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved act-and-rules-summary.md, data-audit-checklist.md, and bilingual assessment workbook data-handling seed themes.
+quizCatalog.push({
+  number: 140,
+  slug: "processor-assurance-review",
+  shortTitle: "Processor Assurance Review",
+  pageTitle: "DPDP Quiz 140 - Processor Assurance Review",
+  eyebrow: "DPDP Quiz 140 | Processor Assurance Review",
+  heroTitle: "Processor Assurance: Check the Relationship, Not Just the Tool",
+  heroIntro: "Five advanced review decisions for teams using vendors or government platforms to process personal data on their behalf.",
+  cardDescription: "Five processor-assurance scenarios on role clarity, written safeguards, authorised access, purpose limits, and audit evidence.",
+  audience: "Programme leads, platform owners, procurement teams, and technical reviewers",
+  focus: "Processor roles, security contracts, access controls, purpose limitation, and evidence",
+  resultSummary: "This set reinforces that an external platform or vendor needs clear instructions, documented safeguards, limited access, and accountable review.",
+  topics: [{ label: "Obligation area", text: "Data Processor accountability and Rule 6 safeguards" }, { label: "Project stage", text: "Vendor onboarding and periodic assurance review" }, { label: "Source", text: "Approved DPDP summary, audit checklist, and bilingual data-handling seeds" }],
+  questions: [
+    { module: "Role clarity", topic: "Government platform support", text: "A team supports a government health programme and processes Nikshay records only under the programme's instructions. What should it document first for a readiness review?", options: ["Its role as a Data Processor and the governing processing arrangement", "That every staff member can decide new uses of the records", "That the records become public because the programme is governmental", "That no written record is needed while access is technical"], correct: 0, explanation: "The approved checklist says Piramal Foundation is likely a Data Processor for Nikshay data and asks for its role and written processing agreement to be formally documented." },
+    { module: "Processor contract", topic: "New MIS vendor", text: "Before a vendor begins hosting a beneficiary MIS, which contract feature is specifically required by the approved guidance?", options: ["Provisions requiring the Data Processor to maintain equivalent security safeguards", "Permission for the vendor to reuse records for unrelated product research", "A promise that security logs will be deleted every month", "A clause giving all vendor employees administrator access"], correct: 0, explanation: "The DPDP summary and audit checklist require contractual provisions with Data Processors that require equivalent security safeguards." },
+    { module: "Authorised access", topic: "Vendor support account", text: "A vendor asks for a single permanent administrator account shared by its whole support team so tickets can be resolved quickly. What is the strongest response?", options: ["Use restricted, authorised access instead of a broadly shared permanent account", "Approve it because vendor staff are automatically authorised", "Share the account password in a project group", "Give the account to every programme employee as well"], correct: 0, explanation: "The approved controls require access to computer resources to be limited to authorised people who need it. Convenience does not justify broad shared access." },
+    { module: "Purpose limitation", topic: "Secondary vendor analytics", text: "An outsourced analytics firm receives beneficiary records to produce the contracted programme dashboard, then proposes using named records to train its own commercial model. What should the programme owner do?", options: ["Refuse the unrelated use unless it has an appropriate separate authorised basis and arrangement", "Allow it because the firm already has the data", "Allow it if the firm removes only the programme logo", "Ask the firm to make the decision without documentation"], correct: 0, explanation: "A processor processes on behalf of the Data Fiduciary for the agreed purpose. Existing access for a programme dashboard is not permission for an unrelated commercial use." },
+    { module: "Assurance evidence", topic: "Quarterly review", text: "During a quarterly review of a hosted MIS, which evidence best shows that processor safeguards are operating rather than merely promised?", options: ["Reviewed access logs, restricted roles, and documented contract security requirements", "A verbal assurance that the vendor takes privacy seriously", "A list of every future feature the vendor hopes to build", "A public link to the entire beneficiary export"], correct: 0, explanation: "The approved audit checklist calls for access controls, logs that are enabled and reviewed, and a processor contract requiring equivalent security. These are concrete assurance checks." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1
