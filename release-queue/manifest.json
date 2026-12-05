@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-04T13:30:32.087Z",
-  "publishedThisRun": "quiz-130-advanced-breach-decision-sequence",
-  "latestPublishedFolder": "quiz-130-advanced-breach-decision-sequence",
-  "lastPublishedAt": "2026-12-04T13:30:32.079Z",
-  "lastPublishedOnLocalDate": "2026-12-04",
+  "updatedAt": "2026-12-05T13:31:00.824Z",
+  "publishedThisRun": "quiz-131-gandhi-fellow-audio-consent",
+  "latestPublishedFolder": "quiz-131-gandhi-fellow-audio-consent",
+  "lastPublishedAt": "2026-12-05T13:31:00.821Z",
+  "lastPublishedOnLocalDate": "2026-12-05",
   "lastNotificationSentFor": "quiz-130-advanced-breach-decision-sequence",
   "queuedFolders": [
-    "quiz-131-gandhi-fellow-audio-consent",
     "quiz-132-implementor-grievance-routing",
     "quiz-133-dhis2-assurance-evidence",
     "quiz-134-bihar-partner-sharing-gate",
@@ -15,7 +14,8 @@
     "quiz-137-child-media-consent-decisions",
     "quiz-138-programme-intake-assurance",
     "quiz-139-bihar-mobile-collection-safeguards",
-    "quiz-140-processor-assurance-review"
+    "quiz-140-processor-assurance-review",
+    "quiz-141-access-offboarding-controls"
   ],
   "queuedCount": 10
 }

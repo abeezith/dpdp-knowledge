@@ -1,7 +1,7 @@
-DPDP Quiz 130 | Advanced Breach Decision Sequence
+DPDP Quiz 131 | Gandhi Fellow Audio Consent
 
-Five advanced breach-response scenarios on evidence preservation, containment, assessment, notifications, and prevention of recurrence.
+Five field-ready scenarios on audio consent, clear purpose explanations, children's recordings, secure sharing, and deletion after use.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-130-advanced-breach-decision-sequence/
+https://abeezith.github.io/dpdp-knowledge/quiz-131-gandhi-fellow-audio-consent/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

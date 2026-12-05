@@ -8800,6 +8800,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved role-guidance.md, data-audit-checklist.md, and bilingual assessment workbook access-control seed themes.
+quizCatalog.push({
+  number: 141,
+  slug: "access-offboarding-controls",
+  shortTitle: "Access Offboarding Controls",
+  pageTitle: "DPDP Quiz 141 - Access Offboarding Controls",
+  eyebrow: "DPDP Quiz 141 | Access Offboarding Controls",
+  heroTitle: "Access Offboarding: Remove Access Before It Becomes Exposure",
+  heroIntro: "Five practical access-lifecycle decisions for programme and platform teams managing accounts, role changes, shared devices, and evidence of review.",
+  cardDescription: "Five access-lifecycle scenarios on minimum permissions, role changes, MFA, shared devices, and review evidence.",
+  audience: "Platform owners, programme managers, IT teams, and supervisors",
+  focus: "Authorised access, timely offboarding, MFA, device controls, and audit evidence",
+  resultSummary: "This set reinforces that access is a lifecycle control: grant only what is needed, review changes quickly, and retain evidence that protections work.",
+  topics: [{ label: "Lifecycle stage", text: "Account provisioning, role change, and offboarding" }, { label: "Obligation area", text: "Reasonable security safeguards and access control" }, { label: "Source", text: "Approved role guidance, audit checklist, and bilingual access-control seeds" }],
+  questions: [
+    { module: "Role-based access", topic: "New district coordinator", text: "A new district coordinator needs to view follow-up records for two assigned blocks. The platform owner proposes granting statewide administrator access so setup is quicker. What should be done?", options: ["Give access limited to the assigned blocks and work tasks", "Grant statewide administrator access because the coordinator is trusted", "Share a former coordinator's account until a new role is created", "Export all records to the coordinator's personal drive"], correct: 0, explanation: "The approved guidance requires access to be limited to authorised people who need it for their role. Faster setup does not justify permissions beyond the assigned work." },
+    { module: "Offboarding", topic: "Transferred field worker", text: "A field worker moves to a different programme and no longer needs the mobile-data collection account used in her prior district. What is the right access action?", options: ["Promptly remove or change the old access and record the review", "Leave the account active in case she returns later", "Keep the account but change only its display name", "Share the account password with the replacement worker"], correct: 0, explanation: "The audit checklist asks whether access is removed quickly when someone leaves or changes role. Retiring or adjusting access promptly reduces unnecessary exposure and creates a review trail." },
+    { module: "Authentication", topic: "Dashboard login", text: "A dashboard holds identifiable beneficiary details. A manager says a username and short password are enough because staff work from the office. Which additional control best matches the readiness checklist?", options: ["Use a second login factor such as an OTP or authenticator step", "Print the password beside each workstation", "Allow one shared login for the whole office", "Ask staff to change the dashboard title each month"], correct: 0, explanation: "The bilingual readiness assessment identifies MFA as a second login step such as an OTP. Office location does not remove the need for stronger protection of personal-data systems." },
+    { module: "Shared device", topic: "Tablet handover", text: "A programme tablet is handed from one survey collector to another at the end of a shift. Which handover practice is safest?", options: ["Lock the device and use separate authorised accounts rather than sharing credentials", "Keep it unlocked so the next collector can continue quickly", "Send the device PIN to the whole team chat", "Copy all local records to a personal phone before handover"], correct: 0, explanation: "The field and audit guidance calls for locked devices and authorised access. Separate accounts make access accountable and avoid turning a shared tablet into a shared identity." },
+    { module: "Review evidence", topic: "Quarterly permissions check", text: "During a quarterly review, a supervisor confirms that former staff no longer appear in the programme system. What should the team retain as evidence of the control?", options: ["A dated access-review record showing the accounts checked and actions taken", "Only a verbal statement that the review happened", "A public spreadsheet listing former staff details", "Nothing, because inactive accounts are not personal-data controls"], correct: 0, explanation: "The approved audit materials emphasise reviewable access controls and records. A dated review record demonstrates that permissions were checked and any changes were handled responsibly." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1
