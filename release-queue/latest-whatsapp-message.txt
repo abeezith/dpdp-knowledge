@@ -1,7 +1,7 @@
-DPDP Quiz 131 | Gandhi Fellow Audio Consent
+DPDP Quiz 132 | Implementor Grievance Routing
 
-Five field-ready scenarios on audio consent, clear purpose explanations, children's recordings, secure sharing, and deletion after use.
+Five practical questions on receiving privacy grievances, recording requests safely, escalation, response timing, and the route to the DPBI.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-131-gandhi-fellow-audio-consent/
+https://abeezith.github.io/dpdp-knowledge/quiz-132-implementor-grievance-routing/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
