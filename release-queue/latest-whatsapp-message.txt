@@ -1,7 +1,7 @@
-DPDP Quiz 132 | Implementor Grievance Routing
+DPDP Quiz 133 | DHIS2 Assurance Evidence
 
-Five practical questions on receiving privacy grievances, recording requests safely, escalation, response timing, and the route to the DPBI.
+Five advanced DHIS2 checks on role permissions, audit-log retention, API-token control, backup recovery evidence, and restricted exports.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-132-implementor-grievance-routing/
+https://abeezith.github.io/dpdp-knowledge/quiz-133-dhis2-assurance-evidence/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
