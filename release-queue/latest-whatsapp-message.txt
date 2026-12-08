@@ -1,7 +1,7 @@
-DPDP Quiz 133 | DHIS2 Assurance Evidence
+DPDP Quiz 134 | Bihar Partner Sharing Gate
 
-Five advanced DHIS2 checks on role permissions, audit-log retention, API-token control, backup recovery evidence, and restricted exports.
+Five Bihar field-to-partner scenarios on checking purpose coverage, sharing only what is needed, controlled access, and documenting a defensible handoff.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-133-dhis2-assurance-evidence/
+https://abeezith.github.io/dpdp-knowledge/quiz-134-bihar-partner-sharing-gate/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

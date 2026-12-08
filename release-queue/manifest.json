@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-07T13:37:46.232Z",
-  "publishedThisRun": "quiz-133-dhis2-assurance-evidence",
-  "latestPublishedFolder": "quiz-133-dhis2-assurance-evidence",
-  "lastPublishedAt": "2026-12-07T13:33:12.755Z",
-  "lastPublishedOnLocalDate": "2026-12-07",
-  "lastNotificationSentFor": "quiz-133-dhis2-assurance-evidence",
+  "updatedAt": "2026-12-08T13:36:00.000Z",
+  "publishedThisRun": "quiz-134-bihar-partner-sharing-gate",
+  "latestPublishedFolder": "quiz-134-bihar-partner-sharing-gate",
+  "lastPublishedAt": "2026-12-08T13:36:00.000Z",
+  "lastPublishedOnLocalDate": "2026-12-08",
+  "lastNotificationSentFor": null,
   "queuedFolders": [
-    "quiz-134-bihar-partner-sharing-gate",
     "quiz-135-data-inventory-baseline",
     "quiz-136-developer-release-assurance",
     "quiz-137-child-media-consent-decisions",
@@ -15,7 +14,8 @@
     "quiz-140-processor-assurance-review",
     "quiz-141-access-offboarding-controls",
     "quiz-142-nikshay-purpose-boundaries",
-    "quiz-143-advanced-breach-evidence"
+    "quiz-143-advanced-breach-evidence",
+    "quiz-144-bi-analyst-reporting-minimisation"
   ],
   "queuedCount": 10
 }
