@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T13:38:00.000Z",
-  "publishedThisRun": "quiz-134-bihar-partner-sharing-gate",
-  "latestPublishedFolder": "quiz-134-bihar-partner-sharing-gate",
-  "lastPublishedAt": "2026-12-08T13:36:00.000Z",
-  "lastPublishedOnLocalDate": "2026-12-08",
-  "lastNotificationSentFor": "quiz-134-bihar-partner-sharing-gate",
+  "updatedAt": "2026-12-09T13:35:43.000Z",
+  "publishedThisRun": "quiz-135-data-inventory-baseline",
+  "latestPublishedFolder": "quiz-135-data-inventory-baseline",
+  "lastPublishedAt": "2026-12-09T13:35:43.000Z",
+  "lastPublishedOnLocalDate": "2026-12-09",
+  "lastNotificationSentFor": "quiz-135-data-inventory-baseline",
   "queuedFolders": [
     "quiz-135-data-inventory-baseline",
     "quiz-136-developer-release-assurance",
@@ -15,7 +15,8 @@
     "quiz-141-access-offboarding-controls",
     "quiz-142-nikshay-purpose-boundaries",
     "quiz-143-advanced-breach-evidence",
-    "quiz-144-bi-analyst-reporting-minimisation"
+    "quiz-144-bi-analyst-reporting-minimisation",
+    "quiz-145-program-officer-rights-triage"
   ],
   "queuedCount": 10
 }

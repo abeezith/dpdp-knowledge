@@ -1,7 +1,7 @@
-DPDP Quiz 134 | Bihar Partner Sharing Gate
+DPDP Quiz 135 | Data Inventory Baseline
 
-Five Bihar field-to-partner scenarios on checking purpose coverage, sharing only what is needed, controlled access, and documenting a defensible handoff.
+Five start-of-project decisions for mapping personal data before reviewing consent, security, sharing, and retention.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-134-bihar-partner-sharing-gate/
+https://abeezith.github.io/dpdp-knowledge/quiz-135-data-inventory-baseline/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
