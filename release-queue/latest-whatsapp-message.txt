@@ -1,7 +1,7 @@
-DPDP Quiz 135 | Data Inventory Baseline
+DPDP Quiz 136 | Developer Release Assurance
 
-Five start-of-project decisions for mapping personal data before reviewing consent, security, sharing, and retention.
+Five release-stage decisions for developers turning DPDP controls into observable safeguards before a beneficiary-data feature reaches production.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-135-data-inventory-baseline/
+https://abeezith.github.io/dpdp-knowledge/quiz-136-developer-release-assurance/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

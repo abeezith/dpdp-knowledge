@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-09T13:35:43.000Z",
-  "publishedThisRun": "quiz-135-data-inventory-baseline",
-  "latestPublishedFolder": "quiz-135-data-inventory-baseline",
-  "lastPublishedAt": "2026-12-09T13:35:43.000Z",
-  "lastPublishedOnLocalDate": "2026-12-09",
-  "lastNotificationSentFor": "quiz-135-data-inventory-baseline",
+  "updatedAt": "2026-12-10T13:29:34.000Z",
+  "publishedThisRun": "quiz-136-developer-release-assurance",
+  "latestPublishedFolder": "quiz-136-developer-release-assurance",
+  "lastPublishedAt": "2026-12-10T13:29:34.000Z",
+  "lastPublishedOnLocalDate": "2026-12-10",
+  "lastNotificationSentFor": "quiz-136-developer-release-assurance",
   "queuedFolders": [
-    "quiz-136-developer-release-assurance",
     "quiz-137-child-media-consent-decisions",
     "quiz-138-programme-intake-assurance",
     "quiz-139-bihar-mobile-collection-safeguards",
@@ -15,7 +14,8 @@
     "quiz-142-nikshay-purpose-boundaries",
     "quiz-143-advanced-breach-evidence",
     "quiz-144-bi-analyst-reporting-minimisation",
-    "quiz-145-program-officer-rights-triage"
+    "quiz-145-program-officer-rights-triage",
+    "quiz-146-jharkhand-notice-accessibility"
   ],
   "queuedCount": 10
 }
