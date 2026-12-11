@@ -8823,6 +8823,29 @@ quizCatalog.push({
   ]
 });
 
+// Source: approved data-audit-checklist.md and role-guidance.md.
+quizCatalog.push({
+  number: 147,
+  slug: "dhis2-export-review",
+  shortTitle: "DHIS2 Export Review",
+  pageTitle: "DPDP Quiz 147 - DHIS2 Export Review",
+  eyebrow: "DPDP Quiz 147 | DHIS2 Export Review",
+  heroTitle: "DHIS2 Export Review: Release Only What the Task Needs",
+  heroIntro: "Five practical decisions for DHIS2 teams deciding when beneficiary-level information may be viewed, exported, shared, retained, or replaced with a safer aggregate.",
+  cardDescription: "Five DHIS2 export decisions on authorised roles, aggregate alternatives, export logs, secure destinations, and retention review.",
+  audience: "DHIS2 administrators, programme data leads, BI analysts, and reviewers",
+  focus: "Authorised access, data minimisation, export controls, audit evidence, and retention discipline",
+  resultSummary: "This set reinforces a simple export rule: verify the purpose and role, reduce the data, use a controlled destination, and leave a reviewable record.",
+  topics: [{ label: "Platform", text: "DHIS2 programme data environment" }, { label: "Lifecycle stage", text: "Viewing, export, sharing, and retention" }, { label: "Source", text: "Approved data-audit checklist and role guidance" }],
+  questions: [
+    { module: "Purpose check", topic: "Monthly review", text: "A district manager asks for a DHIS2 file containing names, phone numbers, and case details to review monthly service coverage. The dashboard can produce block-level totals that answer the stated question. What should the administrator provide?", options: ["The block-level aggregate report, because it meets the stated review need without beneficiary-level data", "The full identifiable file because the manager requested it", "A public link to the complete export so the manager can choose fields", "An export with names replaced by initials but all other identifiers retained"], correct: 0, explanation: "The audit checklist says standard reports should be aggregated before they reach analysts where possible, and exports should be limited to authorised roles. When totals meet the purpose, an identifiable export is unnecessary." },
+    { module: "Role verification", topic: "New analyst", text: "A newly assigned analyst says she needs a beneficiary-level DHIS2 CSV for a task, but her account has only aggregate-report access. What should happen before any export permission is changed?", options: ["Confirm the task, required fields, and authorised role through the established access review", "Give temporary administrator rights because she may need them later", "Ask a colleague to download the file through their account", "Email her another analyst's password for one day"], correct: 0, explanation: "The platform checklist requires beneficiary-level views and exports to be restricted to authorised roles. Access changes should be tied to a work need and reviewed rather than bypassed through shared credentials or broad privileges." },
+    { module: "Export evidence", topic: "Download audit", text: "During a readiness review, the team can see who has permission to export DHIS2 data but cannot tell which files were actually downloaded. Which control should be strengthened?", options: ["Maintain and review export logs showing who downloaded what and when", "Allow exports only from a larger monitor", "Delete old user accounts without recording the change", "Ask each analyst to remember their downloads"], correct: 0, explanation: "The developer guidance calls for export logs showing who downloaded what and when, while the audit checklist requires access logs to be enabled and reviewed. Permission lists alone do not show actual export activity." },
+    { module: "Controlled destination", topic: "Urgent presentation", text: "An authorised user exports a small, identifiable DHIS2 file for an approved case review and wants to send it to a colleague's personal email because the office drive is slow. What is the safest next step?", options: ["Use the approved restricted-access storage or transfer route instead of personal email", "Send it to personal email if the subject line says confidential", "Upload it to an open link that expires after a week", "Print it and leave it at reception for collection"], correct: 0, explanation: "The approved materials require controlled access to personal data and security safeguards for computer resources. A valid business purpose does not make an uncontrolled personal-email transfer appropriate." },
+    { module: "Retention review", topic: "Old working copy", text: "A BI analyst finds a year-old beneficiary-level DHIS2 export in a project folder after the analysis has finished. What should the team check before keeping it?", options: ["Whether a current purpose or legal retention need still justifies the copy; otherwise erase it through the approved process", "Keep it indefinitely because it was once exported by an authorised user", "Copy it into more folders so it is easier to find", "Rename it as archive so no retention review is needed"], correct: 0, explanation: "The approved summary requires personal data to be erased when its purpose is no longer served, unless retention is required by law. An old working export needs a documented purpose-and-retention review rather than automatic indefinite storage." }
+  ]
+});
+
 function renderQuizHtml(quiz) {
   const preparedQuiz = prepareQuizForRendering(quiz);
   const previousQuiz = quiz.number > 1

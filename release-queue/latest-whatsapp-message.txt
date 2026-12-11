@@ -1,7 +1,7 @@
-DPDP Quiz 136 | Developer Release Assurance
+DPDP Quiz 137 | Child Media Consent Decisions
 
-Five release-stage decisions for developers turning DPDP controls into observable safeguards before a beneficiary-data feature reaches production.
+Five child-data scenarios on parent or guardian consent, purpose-specific media use, service without pressure, safe records, and removal requests.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-136-developer-release-assurance/
+https://abeezith.github.io/dpdp-knowledge/quiz-137-child-media-consent-decisions/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

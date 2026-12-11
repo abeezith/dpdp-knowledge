@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-10T13:29:34.000Z",
-  "publishedThisRun": "quiz-136-developer-release-assurance",
-  "latestPublishedFolder": "quiz-136-developer-release-assurance",
-  "lastPublishedAt": "2026-12-10T13:29:34.000Z",
-  "lastPublishedOnLocalDate": "2026-12-10",
+  "updatedAt": "2026-12-11T13:30:50.917Z",
+  "publishedThisRun": "quiz-137-child-media-consent-decisions",
+  "latestPublishedFolder": "quiz-137-child-media-consent-decisions",
+  "lastPublishedAt": "2026-12-11T13:30:50.916Z",
+  "lastPublishedOnLocalDate": "2026-12-11",
   "lastNotificationSentFor": "quiz-136-developer-release-assurance",
   "queuedFolders": [
-    "quiz-137-child-media-consent-decisions",
     "quiz-138-programme-intake-assurance",
     "quiz-139-bihar-mobile-collection-safeguards",
     "quiz-140-processor-assurance-review",
@@ -15,7 +14,8 @@
     "quiz-143-advanced-breach-evidence",
     "quiz-144-bi-analyst-reporting-minimisation",
     "quiz-145-program-officer-rights-triage",
-    "quiz-146-jharkhand-notice-accessibility"
+    "quiz-146-jharkhand-notice-accessibility",
+    "quiz-147-dhis2-export-review"
   ],
   "queuedCount": 10
 }
