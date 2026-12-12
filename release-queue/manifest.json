@@ -1,12 +1,10 @@
 {
-  "updatedAt": "2026-12-11T13:33:00.000Z",
-  "publishedThisRun": "quiz-137-child-media-consent-decisions",
-  "latestPublishedFolder": "quiz-137-child-media-consent-decisions",
-  "lastPublishedAt": "2026-12-11T13:30:50.916Z",
-  "lastPublishedOnLocalDate": "2026-12-11",
-  "lastNotificationSentFor": "quiz-137-child-media-consent-decisions",
+  "updatedAt": "2026-12-12T18:57:00.000Z",
+  "publishedThisRun": "quiz-138-programme-intake-assurance",
+  "latestPublishedFolder": "quiz-138-programme-intake-assurance",
+  "lastPublishedAt": "2026-12-12T18:57:00.000Z",
+  "lastPublishedOnLocalDate": "2026-12-12",
   "queuedFolders": [
-    "quiz-138-programme-intake-assurance",
     "quiz-139-bihar-mobile-collection-safeguards",
     "quiz-140-processor-assurance-review",
     "quiz-141-access-offboarding-controls",
@@ -15,7 +13,8 @@
     "quiz-144-bi-analyst-reporting-minimisation",
     "quiz-145-program-officer-rights-triage",
     "quiz-146-jharkhand-notice-accessibility",
-    "quiz-147-dhis2-export-review"
+    "quiz-147-dhis2-export-review",
+    "quiz-148-intermediate-privacy-by-design"
   ],
   "queuedCount": 10
 }

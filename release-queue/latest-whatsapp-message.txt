@@ -1,7 +1,7 @@
-DPDP Quiz 137 | Child Media Consent Decisions
+DPDP Quiz 138 | Programme Intake Assurance
 
-Five child-data scenarios on parent or guardian consent, purpose-specific media use, service without pressure, safe records, and removal requests.
+Five programme-intake decisions on itemised notices, necessary fields, accessible explanations, consent evidence, and controlled partner sharing.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-137-child-media-consent-decisions/
+Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-138-programme-intake-assurance/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
