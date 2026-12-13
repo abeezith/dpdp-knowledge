@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-12T18:57:00.000Z",
-  "publishedThisRun": "quiz-138-programme-intake-assurance",
-  "latestPublishedFolder": "quiz-138-programme-intake-assurance",
-  "lastPublishedAt": "2026-12-12T18:57:00.000Z",
-  "lastPublishedOnLocalDate": "2026-12-12",
-  "lastNotificationSentFor": "quiz-138-programme-intake-assurance",
+  "updatedAt": "2026-12-13T19:00:00.000+05:30",
+  "publishedThisRun": "quiz-139-bihar-mobile-collection-safeguards",
+  "latestPublishedFolder": "quiz-139-bihar-mobile-collection-safeguards",
+  "lastPublishedAt": "2026-12-13T19:00:00.000+05:30",
+  "lastPublishedOnLocalDate": "2026-12-13",
+  "lastNotificationSentFor": "",
   "queuedFolders": [
-    "quiz-139-bihar-mobile-collection-safeguards",
     "quiz-140-processor-assurance-review",
     "quiz-141-access-offboarding-controls",
     "quiz-142-nikshay-purpose-boundaries",
@@ -15,7 +14,8 @@
     "quiz-145-program-officer-rights-triage",
     "quiz-146-jharkhand-notice-accessibility",
     "quiz-147-dhis2-export-review",
-    "quiz-148-intermediate-privacy-by-design"
+    "quiz-148-intermediate-privacy-by-design",
+    "quiz-149-audit-evidence-checkpoint"
   ],
   "queuedCount": 10
 }
