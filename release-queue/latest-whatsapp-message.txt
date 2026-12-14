@@ -1,7 +1,7 @@
-DPDP Quiz 139 | Bihar Mobile Collection Safeguards
+DPDP Quiz 140 | Processor Assurance Review
 
-Five practical Bihar field decisions on minimum collection, shared-device security, controlled synchronisation, encrypted transmission, and correction requests.
+Five advanced review decisions for teams using vendors or government platforms to process personal data on their behalf.
 
-Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-139-bihar-mobile-collection-safeguards/
+Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-140-processor-assurance-review/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
