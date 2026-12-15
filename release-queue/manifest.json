@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-14T19:00:00.000+05:30",
-  "publishedThisRun": "quiz-140-processor-assurance-review",
-  "latestPublishedFolder": "quiz-140-processor-assurance-review",
-  "lastPublishedAt": "2026-12-14T18:56:29.000+05:30",
-  "lastPublishedOnLocalDate": "2026-12-14",
-  "lastNotificationSentFor": "quiz-140-processor-assurance-review",
+  "updatedAt": "2026-12-15T18:59:00.000+05:30",
+  "publishedThisRun": "quiz-141-access-offboarding-controls",
+  "latestPublishedFolder": "quiz-141-access-offboarding-controls",
+  "lastPublishedAt": "2026-12-15T18:59:00.000+05:30",
+  "lastPublishedOnLocalDate": "2026-12-15",
+  "lastNotificationSentFor": null,
   "queuedFolders": [
-    "quiz-141-access-offboarding-controls",
     "quiz-142-nikshay-purpose-boundaries",
     "quiz-143-advanced-breach-evidence",
     "quiz-144-bi-analyst-reporting-minimisation",
@@ -15,7 +14,8 @@
     "quiz-147-dhis2-export-review",
     "quiz-148-intermediate-privacy-by-design",
     "quiz-149-audit-evidence-checkpoint",
-    "quiz-150-odk-lifecycle-closeout"
+    "quiz-150-odk-lifecycle-closeout",
+    "quiz-151-consent-withdrawal-practice"
   ],
   "queuedCount": 10
 }

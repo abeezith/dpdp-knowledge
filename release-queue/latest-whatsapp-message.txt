@@ -1,7 +1,7 @@
-DPDP Quiz 140 | Processor Assurance Review
+DPDP Quiz 141 | Access Offboarding Controls
 
-Five advanced review decisions for teams using vendors or government platforms to process personal data on their behalf.
+Five practical access-lifecycle decisions on role changes, shared devices, MFA, and access-review evidence.
 
-Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-140-processor-assurance-review/
+Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-141-access-offboarding-controls/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
