@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-15T18:59:00.000+05:30",
-  "publishedThisRun": "quiz-141-access-offboarding-controls",
-  "latestPublishedFolder": "quiz-141-access-offboarding-controls",
-  "lastPublishedAt": "2026-12-15T18:59:00.000+05:30",
-  "lastPublishedOnLocalDate": "2026-12-15",
-  "lastNotificationSentFor": "quiz-141-access-offboarding-controls",
+  "updatedAt": "2026-12-16T19:00:00.000+05:30",
+  "publishedThisRun": "quiz-142-nikshay-purpose-boundaries",
+  "latestPublishedFolder": "quiz-142-nikshay-purpose-boundaries",
+  "lastPublishedAt": "2026-12-16T19:00:00.000+05:30",
+  "lastPublishedOnLocalDate": "2026-12-16",
+  "lastNotificationSentFor": "quiz-142-nikshay-purpose-boundaries",
   "queuedFolders": [
-    "quiz-142-nikshay-purpose-boundaries",
     "quiz-143-advanced-breach-evidence",
     "quiz-144-bi-analyst-reporting-minimisation",
     "quiz-145-program-officer-rights-triage",
@@ -15,7 +14,8 @@
     "quiz-148-intermediate-privacy-by-design",
     "quiz-149-audit-evidence-checkpoint",
     "quiz-150-odk-lifecycle-closeout",
-    "quiz-151-consent-withdrawal-practice"
+    "quiz-151-consent-withdrawal-practice",
+    "quiz-152-notice-comprehension-check"
   ],
   "queuedCount": 10
 }
