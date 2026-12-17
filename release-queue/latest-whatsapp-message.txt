@@ -1,7 +1,7 @@
-DPDP Quiz 142 | Nikshay Purpose Boundaries
+DPDP Quiz 143 | Advanced Breach Evidence
 
-Five applied decisions on authorised access, local copies, purpose limits, and processor discipline for government TB-programme data.
+Five incident-response scenarios on containing a suspected breach, preserving evidence, assessing impact, and communicating useful next steps.
 
-Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-142-nikshay-purpose-boundaries/
+Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-143-advanced-breach-evidence/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
