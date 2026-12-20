@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-18T19:09:59.000+05:30",
-  "publishedThisRun": "quiz-144-bi-analyst-reporting-minimisation",
-  "latestPublishedFolder": "quiz-144-bi-analyst-reporting-minimisation",
-  "lastPublishedAt": "2026-12-18T19:09:59.000+05:30",
-  "lastPublishedOnLocalDate": "2026-12-18",
+  "updatedAt": "2026-12-20T19:00:21+05:30",
+  "publishedThisRun": "quiz-145-program-officer-rights-triage",
+  "latestPublishedFolder": "quiz-145-program-officer-rights-triage",
+  "lastPublishedAt": "2026-12-20T19:00:21+05:30",
+  "lastPublishedOnLocalDate": "2026-12-20",
   "lastNotificationSentFor": "quiz-144-bi-analyst-reporting-minimisation",
   "queuedFolders": [
-    "quiz-145-program-officer-rights-triage",
     "quiz-146-jharkhand-notice-accessibility",
     "quiz-147-dhis2-export-review",
     "quiz-148-intermediate-privacy-by-design",
@@ -17,5 +16,5 @@
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance"
   ],
-  "queuedCount": 10
+  "queuedCount": 9
 }

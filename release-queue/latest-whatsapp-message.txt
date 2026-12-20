@@ -1,7 +1,7 @@
-DPDP Quiz 144 | BI Analyst Reporting Minimisation
+DPDP Quiz 145 | Program Officer Rights Triage
 
-Five analytics and donor-reporting decisions on aggregation, re-identification risk, masked views, controlled exports, and purpose-aware use of programme data.
+Five practical scenarios on receiving, recording, routing, and responding to personal data rights requests.
 
-Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-144-bi-analyst-reporting-minimisation/
+Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-145-program-officer-rights-triage/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
