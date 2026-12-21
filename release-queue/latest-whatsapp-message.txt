@@ -1,7 +1,7 @@
-DPDP Quiz 145 | Program Officer Rights Triage
+DPDP Quiz 146 | Jharkhand Notice Accessibility
 
-Five practical scenarios on receiving, recording, routing, and responding to personal data rights requests.
+Five field-setting decisions on explaining a clear, usable consent notice before collecting beneficiary information.
 
-Take the quiz: https://abeezith.github.io/dpdp-knowledge/quiz-145-program-officer-rights-triage/
+https://abeezith.github.io/dpdp-knowledge/quiz-146-jharkhand-notice-accessibility/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

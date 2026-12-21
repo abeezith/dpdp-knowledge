@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-20T19:00:52+05:30",
-  "publishedThisRun": "quiz-145-program-officer-rights-triage",
-  "latestPublishedFolder": "quiz-145-program-officer-rights-triage",
-  "lastPublishedAt": "2026-12-20T19:00:21+05:30",
-  "lastPublishedOnLocalDate": "2026-12-20",
+  "updatedAt": "2026-12-21T18:58:06+05:30",
+  "publishedThisRun": "quiz-146-jharkhand-notice-accessibility",
+  "latestPublishedFolder": "quiz-146-jharkhand-notice-accessibility",
+  "lastPublishedAt": "2026-12-21T18:58:06+05:30",
+  "lastPublishedOnLocalDate": "2026-12-21",
   "lastNotificationSentFor": "quiz-145-program-officer-rights-triage",
   "queuedFolders": [
-    "quiz-146-jharkhand-notice-accessibility",
     "quiz-147-dhis2-export-review",
     "quiz-148-intermediate-privacy-by-design",
     "quiz-149-audit-evidence-checkpoint",
@@ -16,5 +15,5 @@
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance"
   ],
-  "queuedCount": 9
+  "queuedCount": 8
 }
