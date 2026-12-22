@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-21T18:58:06+05:30",
-  "publishedThisRun": "quiz-146-jharkhand-notice-accessibility",
-  "latestPublishedFolder": "quiz-146-jharkhand-notice-accessibility",
-  "lastPublishedAt": "2026-12-21T18:58:06+05:30",
-  "lastPublishedOnLocalDate": "2026-12-21",
+  "updatedAt": "2026-12-22T19:02:27+05:30",
+  "publishedThisRun": "quiz-147-dhis2-export-review",
+  "latestPublishedFolder": "quiz-147-dhis2-export-review",
+  "lastPublishedAt": "2026-12-22T19:02:27+05:30",
+  "lastPublishedOnLocalDate": "2026-12-22",
   "lastNotificationSentFor": "quiz-146-jharkhand-notice-accessibility",
   "queuedFolders": [
-    "quiz-147-dhis2-export-review",
     "quiz-148-intermediate-privacy-by-design",
     "quiz-149-audit-evidence-checkpoint",
     "quiz-150-odk-lifecycle-closeout",
@@ -15,5 +14,5 @@
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance"
   ],
-  "queuedCount": 8
+  "queuedCount": 7
 }

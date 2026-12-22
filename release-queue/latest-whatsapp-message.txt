@@ -1,7 +1,7 @@
-DPDP Quiz 146 | Jharkhand Notice Accessibility
+DPDP Quiz 147 | DHIS2 Export Review
 
-Five field-setting decisions on explaining a clear, usable consent notice before collecting beneficiary information.
+Five practical decisions on reviewing DHIS2 exports and protecting personal data.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-146-jharkhand-notice-accessibility/
+https://abeezith.github.io/dpdp-knowledge/quiz-147-dhis2-export-review/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
