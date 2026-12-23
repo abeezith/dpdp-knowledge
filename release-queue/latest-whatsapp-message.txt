@@ -1,7 +1,7 @@
-DPDP Quiz 147 | DHIS2 Export Review
+DPDP Quiz 148 | Intermediate Privacy by Design
 
-Five practical decisions on reviewing DHIS2 exports and protecting personal data.
+Five intermediate design decisions on purpose-specific consent, meaningful choices, minimised fields, safer reporting, and review before a new use goes live.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-147-dhis2-export-review/
+https://abeezith.github.io/dpdp-knowledge/quiz-148-intermediate-privacy-by-design/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
