@@ -1,7 +1,7 @@
-DPDP Quiz 148 | Intermediate Privacy by Design
+DPDP Quiz 149 | Audit Evidence Checkpoint
 
-Five intermediate design decisions on purpose-specific consent, meaningful choices, minimised fields, safer reporting, and review before a new use goes live.
+Five practical scenarios on audit evidence, safeguards, accountability, and readiness.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-148-intermediate-privacy-by-design/
+https://abeezith.github.io/dpdp-knowledge/quiz-149-audit-evidence-checkpoint/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

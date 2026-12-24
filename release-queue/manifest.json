@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-23T19:02:51+05:30",
-  "publishedThisRun": "quiz-148-intermediate-privacy-by-design",
-  "latestPublishedFolder": "quiz-148-intermediate-privacy-by-design",
-  "lastPublishedAt": "2026-12-23T19:02:51+05:30",
-  "lastPublishedOnLocalDate": "2026-12-23",
+  "updatedAt": "2026-12-24T19:01:30+05:30",
+  "publishedThisRun": "quiz-149-audit-evidence-checkpoint",
+  "latestPublishedFolder": "quiz-149-audit-evidence-checkpoint",
+  "lastPublishedAt": "2026-12-24T19:01:30+05:30",
+  "lastPublishedOnLocalDate": "2026-12-24",
   "lastNotificationSentFor": "quiz-148-intermediate-privacy-by-design",
   "queuedFolders": [
-    "quiz-149-audit-evidence-checkpoint",
     "quiz-150-odk-lifecycle-closeout",
     "quiz-151-consent-withdrawal-practice",
     "quiz-152-notice-comprehension-check",
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance"
   ],
-  "queuedCount": 6
+  "queuedCount": 5
 }
