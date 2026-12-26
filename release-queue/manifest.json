@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:03:19+05:30",
-  "publishedThisRun": "quiz-150-odk-lifecycle-closeout",
+  "updatedAt": "2026-12-26T18:58:49+05:30",
+  "publishedThisRun": null,
   "latestPublishedFolder": "quiz-150-odk-lifecycle-closeout",
   "lastPublishedAt": "2026-12-26T11:03:19+05:30",
   "lastPublishedOnLocalDate": "2026-12-26",
@@ -9,7 +9,8 @@
     "quiz-151-consent-withdrawal-practice",
     "quiz-152-notice-comprehension-check",
     "quiz-153-karuna-child-data-boundaries",
-    "quiz-154-cross-border-transfer-assurance"
+    "quiz-154-cross-border-transfer-assurance",
+    "quiz-155-platform-inventory-evidence"
   ],
-  "queuedCount": 4
+  "queuedCount": 5
 }
