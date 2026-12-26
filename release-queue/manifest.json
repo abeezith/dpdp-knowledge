@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-24T19:01:30+05:30",
-  "publishedThisRun": "quiz-149-audit-evidence-checkpoint",
-  "latestPublishedFolder": "quiz-149-audit-evidence-checkpoint",
-  "lastPublishedAt": "2026-12-24T19:01:30+05:30",
-  "lastPublishedOnLocalDate": "2026-12-24",
+  "updatedAt": "2026-12-26T11:03:19+05:30",
+  "publishedThisRun": "quiz-150-odk-lifecycle-closeout",
+  "latestPublishedFolder": "quiz-150-odk-lifecycle-closeout",
+  "lastPublishedAt": "2026-12-26T11:03:19+05:30",
+  "lastPublishedOnLocalDate": "2026-12-26",
   "lastNotificationSentFor": "quiz-149-audit-evidence-checkpoint",
   "queuedFolders": [
-    "quiz-150-odk-lifecycle-closeout",
     "quiz-151-consent-withdrawal-practice",
     "quiz-152-notice-comprehension-check",
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance"
   ],
-  "queuedCount": 5
+  "queuedCount": 4
 }

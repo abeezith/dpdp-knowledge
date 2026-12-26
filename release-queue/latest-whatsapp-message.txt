@@ -1,7 +1,7 @@
-DPDP Quiz 149 | Audit Evidence Checkpoint
+DPDP Quiz 150 | ODK Lifecycle Closeout
 
-Five practical scenarios on audit evidence, safeguards, accountability, and readiness.
+Five practical scenarios on closing an ODK data collection project responsibly.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-149-audit-evidence-checkpoint/
+https://abeezith.github.io/dpdp-knowledge/quiz-150-odk-lifecycle-closeout/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
