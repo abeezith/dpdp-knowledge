@@ -1,7 +1,7 @@
-DPDP Quiz 151 | Consent Withdrawal Practice
+DPDP Quiz 152 | Notice Comprehension Check
 
-Five practical decisions for teams receiving, recording, and acting on requests to withdraw consent.
+Five practical decisions for teams making privacy notices clear, timely, and usable in field settings.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-151-consent-withdrawal-practice/
+https://abeezith.github.io/dpdp-knowledge/quiz-152-notice-comprehension-check/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured

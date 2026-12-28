@@ -1,15 +1,14 @@
 {
-  "updatedAt": "2026-12-27T19:04:06+05:30",
-  "publishedThisRun": "quiz-151-consent-withdrawal-practice",
-  "latestPublishedFolder": "quiz-151-consent-withdrawal-practice",
-  "lastPublishedAt": "2026-12-27T19:03:46+05:30",
-  "lastPublishedOnLocalDate": "2026-12-27",
+  "updatedAt": "2026-12-28T20:55:37+05:30",
+  "publishedThisRun": "quiz-152-notice-comprehension-check",
+  "latestPublishedFolder": "quiz-152-notice-comprehension-check",
+  "lastPublishedAt": "2026-12-28T20:55:37+05:30",
+  "lastPublishedOnLocalDate": "2026-12-28",
   "lastNotificationSentFor": "quiz-151-consent-withdrawal-practice",
   "queuedFolders": [
-    "quiz-152-notice-comprehension-check",
     "quiz-153-karuna-child-data-boundaries",
     "quiz-154-cross-border-transfer-assurance",
     "quiz-155-platform-inventory-evidence"
   ],
-  "queuedCount": 4
+  "queuedCount": 3
 }
