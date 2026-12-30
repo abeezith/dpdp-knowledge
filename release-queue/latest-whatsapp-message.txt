@@ -1,7 +1,7 @@
-DPDP Quiz 153 | Karuna Child Data Boundaries
+DPDP Quiz 154 | Cross-Border Transfer Assurance
 
-Five applied choices for health-outreach teams handling children’s information in care, programme monitoring, and communications.
+Five practical scenarios on international data sharing, purpose, minimisation, and safeguards.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-153-karuna-child-data-boundaries/
+https://abeezith.github.io/dpdp-knowledge/quiz-154-cross-border-transfer-assurance/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
