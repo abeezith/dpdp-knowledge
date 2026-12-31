@@ -1,12 +1,10 @@
 {
-  "updatedAt": "2026-12-30T19:00:49+05:30",
-  "publishedThisRun": "quiz-154-cross-border-transfer-assurance",
-  "latestPublishedFolder": "quiz-154-cross-border-transfer-assurance",
-  "lastPublishedAt": "2026-12-30T19:00:26+05:30",
-  "lastPublishedOnLocalDate": "2026-12-30",
+  "updatedAt": "2026-12-31T18:56:40+05:30",
+  "publishedThisRun": "quiz-155-platform-inventory-evidence",
+  "latestPublishedFolder": "quiz-155-platform-inventory-evidence",
+  "lastPublishedAt": "2026-12-31T18:56:40+05:30",
+  "lastPublishedOnLocalDate": "2026-12-31",
   "lastNotificationSentFor": "quiz-154-cross-border-transfer-assurance",
-  "queuedFolders": [
-    "quiz-155-platform-inventory-evidence"
-  ],
-  "queuedCount": 1
+  "queuedFolders": [],
+  "queuedCount": 0
 }

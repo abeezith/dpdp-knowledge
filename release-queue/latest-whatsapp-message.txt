@@ -1,7 +1,7 @@
-DPDP Quiz 154 | Cross-Border Transfer Assurance
+DPDP Quiz 155 | Platform Inventory Evidence
 
-Five practical scenarios on international data sharing, purpose, minimisation, and safeguards.
+Five practical audit decisions on data locations, field definitions, recovery, access, and partner sharing.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-154-cross-border-transfer-assurance/
+https://abeezith.github.io/dpdp-knowledge/quiz-155-platform-inventory-evidence/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
