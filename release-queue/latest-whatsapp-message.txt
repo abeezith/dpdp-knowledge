@@ -1,7 +1,7 @@
-DPDP Quiz 155 | Platform Inventory Evidence
+DPDP Quiz 156 | Field Incident First Response
 
-Five practical audit decisions on data locations, field definitions, recovery, access, and partner sharing.
+Five practical decisions on containing a field data incident, preserving evidence, and escalating promptly.
 
-https://abeezith.github.io/dpdp-knowledge/quiz-155-platform-inventory-evidence/
+https://abeezith.github.io/dpdp-knowledge/quiz-156-field-incident-first-response/
 
 Note: with minimal and anonymous usage stats enabled. No. of visits and completion of quiz are captured
