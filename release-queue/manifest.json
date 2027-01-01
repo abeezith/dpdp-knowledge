@@ -1,10 +1,12 @@
 {
-  "updatedAt": "2027-01-01T19:03:13+05:30",
+  "updatedAt": "2027-01-01T19:04:10+05:30",
   "publishedThisRun": "quiz-156-field-incident-first-response",
   "latestPublishedFolder": "quiz-156-field-incident-first-response",
   "lastPublishedAt": "2027-01-01T19:03:13+05:30",
   "lastPublishedOnLocalDate": "2027-01-01",
-  "lastNotificationSentFor": "quiz-155-platform-inventory-evidence",
-  "queuedFolders": [],
-  "queuedCount": 0
+  "lastNotificationSentFor": "quiz-156-field-incident-first-response",
+  "queuedFolders": [
+    "quiz-157-media-consent-briefing"
+  ],
+  "queuedCount": 1
 }
